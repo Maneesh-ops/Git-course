@@ -1,0 +1,3 @@
+Natcheck commands 
+Ipconfig 
+Ping 
