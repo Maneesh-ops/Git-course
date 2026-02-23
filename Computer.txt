@@ -1,0 +1,1 @@
+In a PBX (Private Branch Exchange) system, SIP credentials are essentially the authentication details that allow a SIP endpoint (like a softphone, IP phone, or another PBX) to register and communicate with the server.
